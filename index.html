@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Magic STORE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+function toggleMenu() {
+  document.getElementById("mobileMenu").classList.toggle("active");
+}
+</script>
+
+
+
+<body>
+
+<!-- Background Particles -->
+<div id="particles-js"></div>
+
+<!-- Header -->
+
+<header class="header">
+
+  <!-- زر الثلاث شرط (موبايل فقط) -->
+  <div class="menu-btn" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="logo-box">
+    <img src="logo.png" alt="Magic Store">
+    <span>Magic STORE</span>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">تعريفي</a>
+    <a href="products.html" class="products-link">منتجاتي</a>
+    <a href="payments.html">طرق الدفع</a>
+  </nav>
+
+  <!-- ليست الموبايل -->
+  <div class="mobile-list" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">الرئيسية</a>
+    <a href="about.html" onclick="toggleMenu()">تعريفي</a>
+    <a href="products.html" onclick="toggleMenu()">منتجاتي</a>
+    <a href="payments.html" onclick="toggleMenu()">طرق الدفع</a>
+  </div>
+
+</header>
+
+
+<!-- Main Section -->
+<section class="hero">
+  <img src="logo.png" class="main-logo">
+
+  <h1>Welcome to Our Website</h1>
+
+  <p>
+    استور من أرخص الأسعار في مصر  
+    ويوفر جميع المنتجات داخل الديسكورد وخارج الديسكورد
+  </p>
+
+  <a href="https://wa.me/+0155617735" class="btn">
+    تواصل عبر واتساب
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+© جميع الحقوق محفوظة لـ 𝓜𝓐𝓖𝓘𝓒 𝒮𝒯𝒪ℛℰ
+</footer>
+
+<script src="particles.js"></script>
+</body>
+</html>
